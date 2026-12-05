@@ -96,6 +96,11 @@ body.menu-is-open { overflow: hidden; }
   .hero-intro { order: 3; margin: 28px 0 0; max-width: none; font-size: 16px; }
 }
 
+/* ---------- "Next case study" link: title at 50% of the design size on desktop only ---------- */
+@media (min-width: 768px) {
+  nav[aria-label="Next case study"] a > span:last-child { font-size: clamp(16px, 2vw, 28px); }
+}
+
 /* ---- generated from the design artboards: desktop ---- */
 .s1{background:#5D352A;color:#F5EFE7}
 .s2{max-width:1280px;margin:0 auto;padding:96px 32px 72px}
